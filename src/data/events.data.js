@@ -220,7 +220,7 @@ export const events = [
     links: {
       program: '',
       flyer: '/files/events/genderlecture/GenderLectureSeries5.pdf',
-      video: '',
+      video: '/files/events/genderlecture/GenderLectureSeries5.mp4',
       external:
         '',
     },
