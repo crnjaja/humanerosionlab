@@ -17,4 +17,22 @@ export const publications = [
     url: 'https://www.alphil.com/revues/1490-1860-geo-regards-n-18-2025.html',
     tags: ['women', 'travel', 'history', 'globalisation'],
   },
+  {
+    title: 'The Principle of Non-refoulement in the Face of Climate-induced Migration. Prospects for Protection under the Inter-American Human Rights System',
+    authors: ['Martina Sardo'],
+    date: '2026',
+    summary:
+      'Authored by Dr Martina Sardo, Postdoctoral Researcher at the Faculty of Law, University of Bern, this article was published in Freedom, Security & Justice: European Legal Studies, No. 3 (2026), pp. 308–344, ISSN-e 2532-2079.\n\nThe article investigates the evolving principle of non-refoulement and its relevance within international refugee law and international human rights law. Drawing on the landmark case of Teitiota v. New Zealand, it examines the contribution of the work of the Inter-American Court of Human Rights.\n\nThrough an in-depth legal analysis, the article aims to advance the current understanding of the role of non-refoulement in international law, particularly in the context of climate-induced migration.',
+    url: 'https://www.fsjeurostudies.eu/2026,-n.-3.html',
+    tags: ['non-refoulement', 'climate migration', 'human rights'],
+  },
+  {
+    title: 'Slow Violence, Toxic Exposure, and the Legal Value of Time',
+    authors: ['Elisa Fornalé'],
+    date: '2026-11-13',
+    summary:
+      'Authored by Prof. Elisa Fornalé, this article is part of the collection Oxford Intersections: Cultures of Waste, published by Oxford University Press in 2026.\n\nThe aim of this article is twofold: first, to understand the relationship between toxification and violence across time and space; and second, to clarify whether the coexistence of complex temporalities affects access to environmental justice. To this end, the article adopts the notion of slow violence as central to understanding the human impacts of exposure to toxic waste.\n\nBy examining the pioneering “Terra dei Fuochi” (Land of Fires) decision adopted by the European Court of Human Rights on 30 January 2025, the article provides a new understanding of the role played by time in translating the visible and less visible impacts of violence. This case, which illustrates how a waste emergency turned into a situation of everyday toxic exposure, allows emerging trajectories for legal responses to be mapped.\n\nThe article explores three key themes: (1) representation of toxic exposure; (2) the intersection between harm, space and time; and (3) legal strategies to ensure access to environmental justice.',
+    url: 'https://doi.org/10.1093/9780198979616.003.0126',
+    tags: ['slow violence', 'toxic exposure', 'environmental justice'],
+  },
 ]

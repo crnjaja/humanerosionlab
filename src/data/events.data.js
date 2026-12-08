@@ -2,6 +2,119 @@ export const fallbackImage = '/files/events/event-placeholder.jpg'
 
 export const events = [
   {
+  id: 'qualitative-methodological-workshop',
+  title: 'Qualitative Methodological Workshop',
+  start: '2026-11-17',
+  end: '2026-11-17',
+  location: 'World Trade Institute, University of Bern, Switzerland',
+  category: 'Workshop',
+  image: '/files/events/Bern.jpg',
+  imageAlt: 'Qualitative Methodological Workshop at the World Trade Institute',
+  speakers: ['Asuncion Fresnoza-Flot', 'Elisa Fornalé'],
+  summary: `On 17 November 2026, as part of the gender activities implemented by the Know the GAP! Team at the World Trade Institute, Prof. Elisa Fornalé organised an interdisciplinary Qualitative Methodological Workshop for PhD candidates. The workshop was led by Prof. Asuncion Fresnoza-Flot of the Laboratory of Anthropology of Contemporary Worlds (LAMC) at the Université libre de Bruxelles (ULB).
+
+  The workshop was structured around two sessions designed to introduce different qualitative methodological tools and approaches. The morning session focused on conducting interviews and transcription methods, combining theoretical insights with empirical exercises. The afternoon session provided participants with the opportunity to conduct practical observations.`,
+  links: {
+    program: '',
+    flyer: '',
+    video: '',
+    external: '',
+  },
+  gallery: [],
+},
+  {
+  id: 'slow-violence-gender-equality-and-climate-agency',
+  title: 'Slow Violence, Gender Equality and Climate Agency',
+  start: '2026-12-02',
+  end: '2026-12-02',
+  location: 'University of La Laguna, Spain',
+  category: 'Seminar',
+  image: '/files/events/LaLaguna.jpg',
+  imageAlt: 'Slow Violence, Gender Equality and Climate Agency at the University of La Laguna',
+  speakers: ['Elisa Fornalé'],
+  summary: `On 2 December 2026, Prof. Elisa Fornalé, Professor and Gender Coordinator at the World Trade Institute of the University of Bern, delivered the seminar “Slow Violence, Gender Equality and Climate Agency” at the Faculty of Law of the University of La Laguna, Spain.
+
+  The seminar explored how environmental changes disproportionately affect vulnerable people and communities, highlighting the importance of incorporating gender equality and human rights into legal and political responses to climate change.
+
+  The event was jointly organised by the Doctoral Programme in Law of the University of La Laguna, the DUEDIL Research Project (Ref. PID2025-172430NB-I00), the Resisting Human Erosion Project and the European Documentation Centre of the University of La Laguna.`,
+  links: {
+    program: '',
+    flyer: '/files/events/ProgramSeminar_EF.jpg',
+    video: '',
+    external: 'https://www.ull.es/portal/agenda/en/evento/seminario-slow-violence-gender-equality-and-climate-agency/',
+  },
+  gallery: [],
+},
+    {
+    id: 'non-refoulement-between-sources-sustainability-and-emerging-challenges-in-international-and-eu-law',
+    title: 'Non-refoulement: Between Sources, Sustainability and Emerging Challenges in International and EU Law',
+    start: '2026-12-15T09:30',
+    end: '2026-12-15T13:00',
+    location: 'University for Foreigners of Perugia, Italy',
+    category: 'Conference',
+    image: '/files/events/Perugia.jpg',
+    imageAlt: 'Non-refoulement Conference',
+    speakers: ['Elisa Fornalé'],
+    summary: `On 15 December 2026, the University of Bern (Prof. Elisa Fornalé), will co-organize the conference “Non-Refoulement: Between Sources, Sustainability and Emerging Challenges in International and EU Law”, together with the University for Foreigners of Perugia (Prof. Maura Marchegiani), and the University of Liverpool (Prof. Elspeth Guild). The event will bring together legal scholars to examine the interpretation and application of the principle of non-refoulement at international and European level`,
+    links: {
+      program: '',
+      flyer: '/files/events/Non-Refoulement.pdf',
+      video: '',
+      external: 'https://www.unistrapg.it/it/non-refoulement-between-sources-sustainability-and-emerging-challenges-international-and-eu-law',
+    },
+    gallery: [],
+  },
+  {
+    id: 'careing-for-data-in-dialogue',
+    title: 'CAREing for Data in Dialogue',
+    start: '2026-12-09T09:00',
+    end: '2026-12-09T17:00',
+    location: 'University of Bern, Switzerland',
+    category: 'Lecture',
+    image: '/files/events/Bern.jpg',
+    imageAlt: 'CAREing for Data in Dialogue',
+    speakers: ['Elisa Fornalé'],
+    summary: `On 9 December 2026, Prof. Elisa Fornalé will participate in “CAREing for Data in Dialogue”, a workshop organized by the University of Bern, bringing together researchers to discuss ethical challenges, data protection, and responsible data management in the humanities and social sciences.
+
+    In her presentation, “Securing Data Vulnerabilities,” Prof. Fornalé will draw on fieldwork conducted in Mexico, Italy, and Bangladesh within the SNSF-funded Resisting Human Erosion project. She will address the practical and ethical challenges of collecting, storing, and transferring sensitive qualitative data involving vulnerable populations (irregular migrants, asylum seekers, and returnees).`,
+    links: {
+      program: 'https://bit.ly/imdialog2026',
+      flyer: '/files/events/CAREing-for-data_Flyer.pdf',
+      video: '',
+      external: 'https://dhbern.github.io/content/events/im_dialog/2026-careing-for-data-in-dialogue/',
+    },
+    gallery: [],
+  },
+  {
+    id: 'gender-and-intersectionality',
+    title: 'Gender and Intersectionality: Research, Education, and Civil Society Engagement',
+    start: '2026-10-22T09:30',
+    end: '2026-10-23T17:30',
+    location: 'Santiago de Compostela, Spain',
+    category: 'Conference',
+    image: '/files/events/Santiago.jpg',
+    imageAlt: 'Gender and Intersectionality: Research, Education, and Civil Society Engagement',
+    speakers: ['Elisa Fornalé'],
+    summary: `On 22–23 October 2026, the Faculty of Law of the the University of Bern together with the World Trade Institute, and Radical Environmental Humanities Hub of the Interuniversity Research Centre for Atlantic Cultural Landscapes (CISPAC) (University of Santiago de Compostela) co-organized the international conference Gender and Intersectionality: Research, Education, and Civil Society Engagement in Santiago de Compostela, Spain.
+
+    This event allowed to advance knowledge and to share good practices on the role of academia and research to address gender inequalities. Over two days, researchers, educators, and practitioners examined the connections between gender, climate change, migration, international trade, education, human rights, and social justice by illustrating diverse research initiatives. Discussions highlighted how environmental crises and social inequalities affect different groups unequally, as well as the importance of recognizing care work in addressing its unequal distribution.
+
+    A roundtable on The Role of Academia in Strengthening Gender Diversity explored how universities can foster inclusive environments, support diverse career pathways, and promote gender equality in research and teaching. Researchers, professors and practioners presented some contributions on key themes around gender and intersectionality. As part of the Faculty of Law at the Unievrsity of Bern, Professor Elisa Fornalé explored her SNSF Consolidator Grant Project Resisting Human Erosion and the PhD Candidate Camilla Paglia introduced her reserch Rethinking Trade, Gender and Climate Change through Intersectional Vulnerability.
+
+    Some innovative educational initiatives have been showcased, including the WTI Know the Gap! Gender activities and the ‘Better Science’ Initiative of the University of Bern. The conference had the privilege to host the presentation by the European Research Council Executive Agency on the role of equality, diversity and inclusion in research together the presentation of the Master’s programme Máster en Igualdade, Xénero e Educación at the University of Santiago de Compostela’s. Other research projects have been presented: the Belmont Forum project Whispers of Time, and the European Research Council (ERC) Advanced Grant project The Catholic Church and the Environment - CATCH, both led by prof. Armiero
+
+    The conference concluded with the launch of edited volume The Building Blocks of Gender Studies: International and European Pathways to Equality. This book will be available as open access (https://editorialescientifica.it/).
+
+    Participants reaffirmed their commitment to strengthening international networks and developing partnerships across disciplines and sectors. By bringing together experts from Europe and beyond, the conference highlighted the importance of interdisciplinary cooperation in advancing gender equality and addressing interconnected global challenges.`,
+    links: {
+      program: '/files/events/CISPAC_Program.pdf',
+      flyer: '/files/events/CISPAC_Flyer.pdf',
+      video: '',
+      external: '',
+    },
+    gallery: [],
+  },
+  {
     id: 'gender-lecture-series-justifying-womens-poverty',
     title: 'Gender Lecture Series - Justifying Women\'s Poverty: Challenging the Constitutional Permissibility of Women\'s Poverty ',
     start: '2026-09-01T12:30',
@@ -123,8 +236,7 @@ export const events = [
     image: '/files/events/Bern.jpg',
     imageAlt: 'Gender Lecture Series 6',
     speakers: ['Diego Falconí Trávez'],
-    summary: `Abstract: This talk explores precarious, communal, and dissident forms of justice emerging from travesti experiences across Abya Yala. Focusing on travesti subjectivities, it examines how travesti bodies have historically been criminalized, racialized, and excluded from legal frameworks. Through the Ecuadorian, Salvadorian, Colombian and Argentinian cases the complexities of reparation will be explained but also how través groups have
-developed their own forms of memory, reparation, and recognition. Against institutional forms of justice that often reproduce colonial, patriarchal, and cisnormative violence, travesti practices open alternative possibilities for repair grounded in archives, collective memory, care, and self-representation. The talk understands justice as a situated and unfinished process, shaped by the tensions, exclusions, and political possibilities generated by travesti subjectivities.
+    summary: `Abstract: This talk explores precarious, communal, and dissident forms of justice emerging from travesti experiences across Abya Yala. Focusing on travesti subjectivities, it examines how travesti bodies have historically been criminalized, racialized, and excluded from legal frameworks. Through the Ecuadorian, Salvadorian, Colombian and Argentinian cases the complexities of reparation will be explained but also how través groups havedeveloped their own forms of memory, reparation, and recognition. Against institutional forms of justice that often reproduce colonial, patriarchal, and cisnormative violence, travesti practices open alternative possibilities for repair grounded in archives, collective memory, care, and self-representation. The talk understands justice as a situated and unfinished process, shaped by the tensions, exclusions, and political possibilities generated by travesti subjectivities.
 
 
     Bio of the speaker: Diego Falconí Trávez (Quito, 1979) is a lawyer specializing in human rights and an academic in literary theory and comparative literature. He is a Lecturer in Literary Theory at the Universitat Autònoma de Barcelona (UAB) and a researcher at the College of Jurisprudence of Universidad San Francisco de Quito. He is also involved in sex-dissident and anti-racist movements in Barcelona. His research focuses on literary and cultural texts in relation to gender, decoloniality, and anti-racism, as well as on the intersections between literature and law. He has published monographs and scholarly articles addressing sexual dissidence, the cultural construction of the contemporary Andes, and Latin American migration to Spain and Catalonia. In 2016, he received the Casa de las Américas Prize in the Essay category.`,
